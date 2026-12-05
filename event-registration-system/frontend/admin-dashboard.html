@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <h2>Admin Dashboard</h2>
+
+        <div>
+            <a href="index.html">Home</a>
+            <button id="logoutBtn">Logout</button>
+        </div>
+    </nav>
+
+    <main class="container">
+
+        <h2>Create New Event</h2>
+
+        <form id="eventForm" class="form-card">
+
+            <label>Event Title</label>
+            <input type="text" id="title" required minlength="3">
+
+            <label>Description</label>
+            <textarea id="description"></textarea>
+
+            <label>Event Date</label>
+            <input type="datetime-local" id="date" required>
+
+            <label>Venue</label>
+            <input type="text" id="venue" required>
+
+            <label>Seat Limit</label>
+            <input type="number" id="seatLimit" min="1" required>
+
+            <button type="submit">Add Event</button>
+
+        </form>
+
+        <p id="message" class="message"></p>
+
+        <h2>Manage Events</h2>
+
+        <div id="adminEvents" class="event-grid">
+            Loading...
+        </div>
+
+    </main>
+
+    <script src="js/admin.js"></script>
+
+</body>
+</html>
